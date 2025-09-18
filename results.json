@@ -1,0 +1,16 @@
+[
+    {
+        "name": "good bye.txt",
+        "path": "D:\\DataScience\\Python погружение\\TestFolder\\good bye.txt",
+        "parent": "D:\\DataScience\\Python погружение\\TestFolder",
+        "type": "file",
+        "size": 13
+    },
+    {
+        "name": "hello.txt",
+        "path": "D:\\DataScience\\Python погружение\\TestFolder\\hello.txt",
+        "parent": "D:\\DataScience\\Python погружение\\TestFolder",
+        "type": "file",
+        "size": 11
+    }
+]
